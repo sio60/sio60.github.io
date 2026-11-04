@@ -58,7 +58,8 @@
   function draw() {
     frame = 0;
     const range = Math.max(1, journey.offsetHeight - h);
-    const progress = paused ? 0 : clamp(-journey.getBoundingClientRect().top / range);
+    // Complete the morph first, then hold the portrait while scrolling through the remaining cover.
+    const progress = paused ? 0 : clamp(-journey.getBoundingClientRect().top / (range * .58));
     const p = smooth((progress - .08) / .78);
     const leave = 1 - smooth(progress / .3);
     hero.style.opacity = labels.style.opacity = bottom.style.opacity = String(leave);

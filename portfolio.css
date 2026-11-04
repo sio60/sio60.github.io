@@ -20,3 +20,11 @@
 .portfolio-home .hero-bottom{justify-content:flex-end;bottom:5%}
 .portfolio-home .discipline-labels{bottom:14%}
 @media(max-width:600px){.portfolio-home .hero-content{top:12%}.portfolio-home .hero-content h1{font-size:13vw;margin:20px 0}.portfolio-home .hero-content .eyebrow{font-size:10px}.portfolio-home .discipline-labels{bottom:30%;font-size:8px}.portfolio-home .hero-bottom{bottom:8%}.portfolio-home .hero-bottom a{max-width:none}}
+
+/* Leave room to read the assembled introduction before the next section. */
+.portfolio-home .intro-journey{height:270svh;min-height:1500px}
+.portfolio-home.no-motion .intro-journey{height:auto;min-height:0}
+.intro-profile{mask-image:none;-webkit-mask-image:none}
+.intro-profile img{width:auto;height:auto;max-width:100%;max-height:100%;margin-inline:auto;mask-image:linear-gradient(to bottom,transparent 0%,#000 8%,#000 74%,transparent 99%),linear-gradient(to right,transparent 0%,#000 9%,#000 78%,transparent 100%);mask-composite:intersect;-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 8%,#000 74%,transparent 99%),linear-gradient(to right,transparent 0%,#000 9%,#000 78%,transparent 100%);-webkit-mask-composite:source-in}
+
+.portfolio-home .site-footer h2{font-size:clamp(20px,5vw,72px);white-space:nowrap;letter-spacing:-.055em}
