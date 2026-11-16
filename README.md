@@ -1,20 +1,17 @@
 # 김유나 포트폴리오
 
-GitHub Pages용 HTML/CSS/JavaScript 사이트. 기존 블루·라벤더 색감과 대형 타이포그래피를 유지합니다.
+GitHub Pages용 HTML/CSS 사이트. 블루·라벤더 색감, Pretendard, 대형 타이포그래피.
 
 ## 구성
-- `index.html`: 소개, 하이미디어 경력·등록 성과, AI 롱폼, 마케팅 사례, 교육
-- `about.html`: 경력·역량·일하는 방식
-- `marketing.html`: 목표·역할·적용 결과, 광고·상담·영상·자동화 사례
-- `hundred-days.html`: 기존 주소를 위한 안내 페이지. 이전 게임 기록은 현재 포트폴리오에서 제외
-- `portfolio.css`, `case-refresh.css`, `resume-refresh.css`: 기존 디자인과 반응형 보완
-- `portfolio.js`: 사진을 사용하지 않는 메뉴 상태 처리
+- `index.html`: 소개, 마케팅(광고 퍼널·소재·채팅형 광고·문의 데이터·홈페이지), AI 콘텐츠(롱폼 영상·인스타그램), 게임 《철거 전야》(가제), 그 밖의 프로젝트, 수상, 교육
+- `pj.css`: 프로젝트 블록(목표·Skill·역할·성과 + 작업 이미지). PDF 포트폴리오와 같은 구성·색
+- `assets/pf/`: 작업 이미지. `assets/kimyuna_portfolio.pdf`: 같은 디자인의 PDF 포트폴리오
+- `about.html`, `marketing.html`: 이전 상세 페이지
 
-프로필·수상·화면 사진은 페이지에서 모두 제외했습니다. 이미지에 의존하는 인트로와 라이트박스도 사용하지 않습니다. 롱폼 영상은 공개된 Google Drive 원본으로 연결합니다.
+본인 사진은 쓰지 않습니다. 수상 사진은 얼굴 모자이크본만 씁니다.
 
-## 실행·배포
-이 디렉터리에서 `python -m http.server 4173 --bind 127.0.0.1` 실행.
-`main` 루트가 https://sio60.github.io/ 로 배포됩니다.
+## 프로젝트 블록 갱신
+PDF 원본 `output/pdf/_claude_rebuild_20261116/portfolio_web.html`을 고친 뒤 같은 폴더의 `build_web.py`를 실행하면 `index.html`의 `<!--PJ-START-->`~`<!--PJ-END-->` 사이가 다시 만들어집니다.
 
-## 작성 기준
-사용자 이력서의 인적·교육 정보, 기존 공개 포트폴리오의 업무 범위, 사용자가 제공한 영상 링크를 기준으로 정리했습니다. 다른 사람의 실적을 옮기거나 전환율·매출·시간 단축 수치를 만들지 않았습니다. 사용자가 확인한 3개월간 광고 유입 후 실제 등록 14명을 성과로 반영했습니다. ROI는 포함하지 않습니다.
+## 실행
+이 디렉터리에서 `python -m http.server 4173 --bind 127.0.0.1`. `main` 루트가 https://sio60.github.io/ 로 배포됩니다.
